@@ -43,11 +43,7 @@ if (NODE_JS_MAJOR_VERSION >= 22) {
           ["--stdin-filepath", "foo.js", "--config", configFileName],
           { input: code, nodeOptions: NODE_TS_SUPPORT_FLAGS },
         );
-    // THIS WILL PRINT THE ACTUAL CRASH:
-    if (result.stderr) {
-      console.error("🚨 HIDDEN PRETTIER CRASH 🚨\n", result.stderr);
-    }
-
+        expect(result.stderr).toBe("");
         expect(getOutputTabWidth(result.stdout)).toBe(expectedTabWidth);
       });
     }

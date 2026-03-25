@@ -318,13 +318,10 @@ ns|* {}
 |* {}
 
 =====================================output=====================================
-.a,
-.b,
-.c {
+.a, .b, .c {
 }
 .r {
-  &,
-  &:hover {
+  &, &:hover {
   }
 }
 
@@ -352,23 +349,17 @@ ns|* {}
   .asdasldaskdhjkashdahsdkjahskdjhakjsdkjahsdhkas {
 }
 
-.parent,
-.another-parent {
+.parent, .another-parent {
 }
-.parent,
-.another-parent {
+.parent, .another-parent {
 }
-.parent,
-.another-parent {
+.parent, .another-parent {
 }
-.parent,
-.another-parent {
+.parent, .another-parent {
 }
-.parent,
-.another-parent {
+.parent, .another-parent {
 }
-.parent,
-.another-parent {
+.parent, .another-parent {
 }
 
 .parent.child {

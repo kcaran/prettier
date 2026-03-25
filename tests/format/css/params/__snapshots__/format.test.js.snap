@@ -5,14 +5,14 @@ exports[`params.css format 1`] = `
 parsers: ["css"]
                                                       printWidth: 80 (default) |
 =====================================input======================================
-.clusterPlannerDialog input[type="text"],
-.clusterPlannerDialog .uiTypeahead {
+.clusterPlannerDialogBeta input[type="text"],
+.clusterPlannerDialogBeta .uiTypeahead {
   width: 220px;
 }
 
 =====================================output=====================================
-.clusterPlannerDialog input[type="text"],
-.clusterPlannerDialog .uiTypeahead {
+.clusterPlannerDialogBeta input[type="text"],
+.clusterPlannerDialogBeta .uiTypeahead {
   width: 220px;
 }
 

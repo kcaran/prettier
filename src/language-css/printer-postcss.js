@@ -358,15 +358,7 @@ function genericPrint(path, options, print) {
               line,
             ]
           : "",
-        join(
-          [
-            ",",
-            insideAtRuleNode(path, ["extend", "custom-selector", "nest"])
-              ? line
-              : hardline,
-          ],
-          path.map(print, "nodes"),
-        ),
+        join([",", line], path.map(print, "nodes")),
       ]);
 
     case "selector-selector": {

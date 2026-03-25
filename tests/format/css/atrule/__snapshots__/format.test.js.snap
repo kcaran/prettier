@@ -2842,8 +2842,7 @@ margin-top: 100px;
   30% {
     top: 50px;
   }
-  68%,
-  72% {
+  68%, 72% {
     left: 50px;
   }
   100% {
@@ -2859,8 +2858,7 @@ margin-top: 100px;
   30% {
     top: 50px;
   }
-  68%,
-  72% {
+  68%, 72% {
     left: 50px;
   }
   100% {
@@ -2876,8 +2874,7 @@ margin-top: 100px;
   30% {
     top: 50px;
   }
-  68%,
-  72% {
+  68%, 72% {
     left: 50px;
   }
   100% {
@@ -2893,8 +2890,7 @@ margin-top: 100px;
   30% {
     top: 50px;
   }
-  68%,
-  72% {
+  68%, 72% {
     left: 50px;
   }
   100% {
@@ -2910,8 +2906,7 @@ margin-top: 100px;
   30% {
     top: 50px;
   }
-  68%,
-  72% {
+  68%, 72% {
     left: 50px;
   }
   100% {
@@ -2930,8 +2925,7 @@ margin-top: 100px;
     top: 50px;
   }
 
-  68%,
-  72% {
+  68%, 72% {
     left: 50px;
   }
 
@@ -4461,10 +4455,7 @@ B
 }
 @supports selector(:not(.a, .b)) and selector(:focus-visible) {
 }
-@supports selector(
-  .a,
-  .b
-) {
+@supports selector(.a, .b) {
 }
 @supports selector() {
 }
@@ -4482,16 +4473,9 @@ B
 @supports selector(:not(.a, .b)) {
 }
 
-@supports selector(
-  :not(.a, .b),
-  :not(.b, .c)
-) {
+@supports selector(:not(.a, .b), :not(.b, .c)) {
 }
-@supports selector(
-  :not(.a, .b),
-  .b,
-  .c
-) {
+@supports selector(:not(.a, .b), .b, .c) {
 }
 
 @supports selector(:not(.a, .b)) {

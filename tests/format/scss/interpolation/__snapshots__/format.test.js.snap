@@ -249,8 +249,7 @@ $icons:
   weather "\\602";
 
 @each $icon in $icons {
-  .icon-#{nth($icon, 1)},
-  %icon-#{nth($icon, 1)} {
+  .icon-#{nth($icon, 1)}, %icon-#{nth($icon, 1)} {
     content: "#{nth($icon, 2)}";
   }
 }
@@ -459,8 +458,7 @@ $icons:
   weather "\\602";
 
 @each $icon in $icons {
-  .icon-#{nth($icon, 1)},
-  %icon-#{nth($icon, 1)} {
+  .icon-#{nth($icon, 1)}, %icon-#{nth($icon, 1)} {
     content: "#{nth($icon, 2)}";
   }
 }

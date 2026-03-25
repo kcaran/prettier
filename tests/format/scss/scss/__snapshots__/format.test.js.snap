@@ -338,8 +338,7 @@ p {
     display: none;
   }
 }
-.foo.bar .baz.bang,
-.bip.qux {
+.foo.bar .baz.bang, .bip.qux {
   $selector: &;
 }
 @mixin does-parent-exist {
@@ -858,8 +857,7 @@ p {
     display: none;
   }
 }
-.foo.bar .baz.bang,
-.bip.qux {
+.foo.bar .baz.bang, .bip.qux {
   $selector: &;
 }
 @mixin does-parent-exist {
