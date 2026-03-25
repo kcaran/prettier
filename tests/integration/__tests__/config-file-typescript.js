@@ -22,7 +22,7 @@ if (NODE_JS_MAJOR_VERSION >= 22) {
     const output = await runCli(
       "cli/config/ts/auto-discovery/",
       ["--stdin-filepath", "foo.js"],
-      { input: code },
+      { input: code, nodeOptions: NODE_TS_SUPPORT_FLAGS },
     ).stdout;
 
     expect(output).toBe(TAB_WIDTH_3_OUTPUT);
@@ -38,13 +38,17 @@ if (NODE_JS_MAJOR_VERSION >= 22) {
       { configFileName: "prettier.config.ts", expectedTabWidth: 5 },
     ]) {
       test(`Should format file with tabWidth: ${expectedTabWidth} with config file '${configFileName}'.`, async () => {
-        const output = await runCli(
+        const result = await runCli(
           "cli/config/ts/config-file-names/",
           ["--stdin-filepath", "foo.js", "--config", configFileName],
-          { input: code },
-        ).stdout;
+          { input: code, nodeOptions: NODE_TS_SUPPORT_FLAGS },
+        );
+    // THIS WILL PRINT THE ACTUAL CRASH:
+    if (result.stderr) {
+      console.error("🚨 HIDDEN PRETTIER CRASH 🚨\n", result.stderr);
+    }
 
-        expect(getOutputTabWidth(output)).toBe(expectedTabWidth);
+        expect(getOutputTabWidth(result.stdout)).toBe(expectedTabWidth);
       });
     }
   });
